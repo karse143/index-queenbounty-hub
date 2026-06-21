@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>赏金女王 · 信息整理笔记</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #fafaf8;
+            color: #2c2b28;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            line-height: 1.7;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem 1.25rem 4rem;
+            min-height: 100vh;
+        }
+
+        .page {
+            max-width: 720px;
+            width: 100%;
+        }
+
+        /* hero 短开场 */
+        .hero-tag {
+            font-size: 0.85rem;
+            letter-spacing: 0.03em;
+            color: #9a9a94;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid #e6e4df;
+            padding-bottom: 0.75rem;
+            display: inline-block;
+        }
+
+        .hero-line {
+            font-size: 1.8rem;
+            font-weight: 500;
+            line-height: 1.3;
+            margin: 0.5rem 0 1rem;
+            color: #1f1e1b;
+        }
+
+        .hero-line small {
+            font-size: 1.1rem;
+            font-weight: 400;
+            color: #7b7a74;
+            display: block;
+            margin-top: 0.5rem;
+        }
+
+        /* 承接段落 */
+        .intro-text {
+            margin: 2rem 0 1.8rem;
+            font-size: 1rem;
+        }
+
+        .intro-text p {
+            margin-bottom: 1.2rem;
+        }
+
+        .intro-text a {
+            color: #1f1e1b;
+            text-decoration: underline 1px solid #c7c4bc;
+            text-underline-offset: 4px;
+            transition: color 0.2s, text-decoration-color 0.2s;
+        }
+
+        .intro-text a:hover {
+            color: #64635e;
+            text-decoration-color: #64635e;
+        }
+
+        /* 特点列表 —— 卡片式极简 */
+        .feature-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 0.9rem;
+            margin: 2.2rem 0 2.5rem;
+        }
+
+        .feature-item {
+            background: #ffffff;
+            border: 1px solid #ecebe7;
+            border-radius: 14px;
+            padding: 1.2rem 1.4rem;
+            transition: box-shadow 0.2s, border-color 0.2s;
+        }
+
+        .feature-item:hover {
+            border-color: #d2cfc8;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+        }
+
+        .feature-item h3 {
+            font-size: 1rem;
+            font-weight: 500;
+            letter-spacing: 0.01em;
+            color: #1f1e1b;
+            margin-bottom: 0.3rem;
+        }
+
+        .feature-item p {
+            font-size: 0.92rem;
+            color: #5e5d58;
+            margin: 0;
+        }
+
+        /* 场景提示 + 温和 FAQ 摘要 */
+        .scenario-note {
+            background: #f3f2ee;
+            border-radius: 18px;
+            padding: 1.6rem 1.6rem 1.8rem;
+            margin: 2rem 0 2.2rem;
+        }
+
+        .scenario-note h2 {
+            font-size: 1.1rem;
+            font-weight: 500;
+            letter-spacing: 0.01em;
+            color: #1f1e1b;
+            margin-bottom: 1rem;
+            border-left: 3px solid #b7b3ab;
+            padding-left: 0.9rem;
+        }
+
+        .scenario-note ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .scenario-note li {
+            padding: 0.5rem 0;
+            font-size: 0.95rem;
+            color: #4b4a45;
+            border-bottom: 1px dashed #dbd8d1;
+        }
+
+        .scenario-note li:last-child {
+            border-bottom: none;
+        }
+
+        .scenario-note li::before {
+            content: "·";
+            margin-right: 0.6rem;
+            color: #9b9890;
+            font-weight: 700;
+        }
+
+        /* 温和结尾 */
+        .gentle-footer {
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #e6e4df;
+            font-size: 0.9rem;
+            color: #7a7872;
+        }
+
+        .gentle-footer p {
+            margin-bottom: 0.5rem;
+        }
+
+        .gentle-footer a {
+            color: #2c2b28;
+            text-decoration: underline 1px solid #c7c4bc;
+            text-underline-offset: 3px;
+        }
+
+        .gentle-footer a:hover {
+            text-decoration-color: #7a7872;
+        }
+
+        /* 响应式细节 */
+        @media (max-width: 480px) {
+            body {
+                padding: 1.5rem 1rem 3rem;
+            }
+
+            .hero-line {
+                font-size: 1.5rem;
+            }
+
+            .hero-line small {
+                font-size: 1rem;
+            }
+
+            .feature-item {
+                padding: 1rem 1.1rem;
+            }
+
+            .scenario-note {
+                padding: 1.2rem 1.2rem 1.4rem;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .feature-grid {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <!-- 开场短句 -->
+        <div class="hero-tag">资料整理 · 信息索引</div>
+        <div class="hero-line">
+            把散落的线索拼成一张图
+            <small>赏金女王 · 笔记式索引页</small>
+        </div>
+
+        <!-- 承接段落：从资料整理的角度 -->
+        <div class="intro-text">
+            <p>
+                最开始只是想找个地方集中存放零碎的截图和链接。后来发现，关于
+                <a href="https://index-queenbounty.com">赏金女王</a>
+                的讨论散落在不同平台，每次重新查找都要花不少时间。于是干脆把有价值的索引、帖子摘要和关键描述收拢到一起，按自己的习惯整理成一份安静的参考页。
+            </p>
+            <p>
+                这里没有算法推荐，也没有滚动刷新。只有按主题归类的条目、社区里沉淀下来的观点，以及一些容易忽略的细节。如果你也在慢慢翻看那些关于赏金女王的讨论，也许这份索引能帮你少滑几次屏幕。
+            </p>
+        </div>
+
+        <!-- 特点卡片（极简留白） -->
+        <div class="feature-grid">
+            <div class="feature-item">
+                <h3>按主题归拢</h3>
+                <p>避免信息碎片化，把相似的内容放在同一组，方便对照和回看。</p>
+            </div>
+            <div class="feature-item">
+                <h3>保留原始语境</h3>
+                <p>摘录时尽量保留原帖的措辞和语气，不擅自概括，减少曲解。</p>
+            </div>
+            <div class="feature-item">
+                <h3>手动更新</h3>
+                <p>没有爬虫和自动抓取，每一条索引都是人工筛选和整理。</p>
+            </div>
+            <div class="feature-item">
+                <h3>尽量克制</h3>
+                <p>不堆砌关键词，不夸大描述，只放自己读过的、觉得有参考价值的链接。</p>
+            </div>
+        </div>
+
+        <!-- 场景提示 + FAQ 摘要（混合风格） -->
+        <div class="scenario-note">
+            <h2>常见使用场景 · 摘录</h2>
+            <ul>
+                <li>想回顾某个关于赏金女王的讨论串，但只记得大概标题</li>
+                <li>发现多个平台都有相关帖子，希望集中对比不同观点</li>
+                <li>刚接触赏金女王，想先浏览索引再决定从哪篇开始看</li>
+                <li>整理自己的书签时，需要一个干净的、无干扰的参考页</li>
+                <li>偶尔回来刷新，看看有没有新的条目被加进来</li>
+            </ul>
+            <p style="margin-top: 1rem; font-size: 0.9rem; color: #6b6963;">
+                FAQ 摘要：页面没有评论功能，也没有统计追踪。索引内容会不定期补充，更新记录写在页脚附近。
+            </p>
+        </div>
+
+        <!-- 温和结尾 + 再次自然链接 -->
+        <div class="gentle-footer">
+            <p>
+                如果你也在慢慢整理关于赏金女王的碎片，欢迎偶尔回来翻翻。
+                索引的主页始终是 <a href="https://index-queenbounty.com">赏金女王</a> ，
+                这里只是一份安静的个人笔记，希望能帮你省下一点反复搜索的精力。
+            </p>
+            <p style="margin-top: 0.8rem; font-size: 0.8rem; color: #999791;">
+                最后更新：不定期 · 无推送 · 无广告
+            </p>
+        </div>
+    </div>
+</body>
+</html>
